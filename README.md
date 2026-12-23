@@ -6,7 +6,7 @@ PRA3024 | Maastricht Science Programme | Maastricht University
 
 This repository contains computational physics and data analysis coursework. The course introduced various computational methods and their applications across different fields of physics.
 
-###Purpose
+##Purpose
 
 This repository serves as an archive of previous academic course work. The notebooks have been preserved in their original form and have not been updated or retested since the course.
 
